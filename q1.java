@@ -1,3 +1,4 @@
+//printing name
 public class q1 {
     void main(String[] args){
         System.out.println("Abhijith Shaji");

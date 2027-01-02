@@ -1,3 +1,4 @@
+// displaying first n natural numbers
 public class q3{
     public static void main(String[] args){
         int n = 10;
